@@ -1,4 +1,4 @@
-# Sumuk's Portfolio
+# Sumukha's Portfolio
 
 A modern, responsive portfolio website built with HTML, CSS, and JavaScript. Showcase your projects, skills, and professional experience as an aspiring Business Analyst.
 
@@ -205,3 +205,4 @@ Update the contact section with your email and phone for interested recruiters a
 ---
 
 **Good luck with your portfolio! Remember to update it regularly with new projects and achievements! 🎉**
+
